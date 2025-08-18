@@ -9,7 +9,7 @@ lint:
 
 build:
 	docker build --pull \
-	 --build-arg BASE_IMAGE=behretv/rtab-map-dependencies:latest \
+	 --build-arg BASE_IMAGE=hmcvlab/rtab-map-dependencies:lates \
    --build-arg CATKIN_WS=/root/catkin_ws \
    --build-arg ROS_DISTRO=iron \
    --build-arg UBUNTU_VERSION=20.04 \
